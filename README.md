@@ -50,8 +50,11 @@ cp .env.local.example .env.local
 
 4. Set up the database:
 ```bash
-# Create database and run migrations (coming in next tasks)
+# Install PostgreSQL 14+ first, then:
 npm run db:setup
+
+# Or with sample data for development:
+npm run db:setup:seed
 ```
 
 5. Start the development server:

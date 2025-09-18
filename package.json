@@ -10,7 +10,11 @@
     "type-check": "tsc --noEmit",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "db:setup": "cd database && ./setup.sh",
+    "db:setup:seed": "cd database && ./setup.sh --with-seed",
+    "db:verify": "cd database && ./setup.sh --verify-only",
+    "db:reset": "cd database && ./setup.sh --with-seed"
   },
   "dependencies": {
     "next": "^14.0.0",

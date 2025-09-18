@@ -1,0 +1,6 @@
+# This directory will contain database migration files
+# Migration files follow the pattern: YYYYMMDD_HHMMSS_description.sql
+
+# Example:
+# 20241218_120000_add_user_preferences.sql
+# 20241219_090000_create_notifications_table.sql
